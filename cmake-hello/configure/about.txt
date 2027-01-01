@@ -1,0 +1,2 @@
+Version @PROJECT_VERSION@
+Configured at @BUILD_TIME@
